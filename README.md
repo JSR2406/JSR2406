@@ -1,58 +1,78 @@
 <p align="center">
-  <img width="100%" src="./profile-banner.png" alt="Janmejay Singh Rathore · Applied AI, machine learning and backend engineering">
+  <img width="100%" src="./profile-banner.png" alt="Janmejay Singh Rathore — Applied AI, machine learning and backend engineering">
 </p>
+
+<h2 align="center">Applied AI · Agentic Systems · ML Engineering · Full-Stack Development</h2>
 
 <p align="center">
-  <a href="#selected-projects"><strong>Selected projects</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#project-catalog"><strong>Project catalog</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#technical-toolkit"><strong>Technical toolkit</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/janmejay-singh-rathore"><strong>LinkedIn ↗</strong></a>
+  <a href="https://linkedin.com/in/janmejay-singh-rathore"><strong>LinkedIn</strong></a> ·
+  <a href="#featured-engineering"><strong>Projects</strong></a> ·
+  <a href="#technical-skill-map"><strong>Skills</strong></a> ·
+  <a href="#contributions--engineering-work"><strong>Contributions</strong></a> ·
+  <a href="#project-catalog"><strong>Repository catalog</strong></a>
 </p>
 
-I’m an **Artificial Intelligence & Data Science student at DY Patil College of Engineering, Akurdi**. I build ML prototypes with documented evaluation, APIs, and usable interfaces. I also led the technical team for **Sambhav 3.0**, our college techfest.
+<p align="center">![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1F2937?style=for-the-badge&logo=langgraph&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)</p>
 
-**Open to AI/ML and software engineering internships and research collaborations.**
+I'm an **Artificial Intelligence & Data Science student at DY Patil College of Engineering, Akurdi, Pune** building applied AI products across retrieval, agent orchestration, ML experimentation, backend APIs and end-to-end web systems. I enjoy translating research and product requirements into code that is inspectable, testable and usable.
 
-## Selected projects
+- **Engineering interests:** evidence-grounded LLM systems, tool-using agents, multilingual interfaces, ML evaluation and reliable backend workflows.
+- **Technical leadership:** led the technical team for [Sambhav 3.0](https://github.com/JSR2406/SAMBHAV3.0), our college techfest.
+- **Open to:** AI/ML engineering, software engineering internships and research collaborations.
 
-### [Fraud Detection Dashboard ↗](https://github.com/JSR2406/Fraud-Detection-Dashboard-)
+## Featured engineering
 
-`Applied ML` · `Python` · `FastAPI` · `Streamlit`
+| Project | Technical focus | Explore the implementation |
+| --- | --- | --- |
+| [AI Business Saathi](https://github.com/JSR2406/Market-Research-Agent-) | Agentic AI · LangGraph · FastAPI · Next.js | [Agent workflows](https://github.com/JSR2406/Market-Research-Agent-/tree/main/backend/agentic) · [tests](https://github.com/JSR2406/Market-Research-Agent-/tree/main/tests) · [demo](https://market-research-agent-neon.vercel.app) |
+| [IS Sarthi](https://github.com/JSR2406/is-sarthi) | Semantic retrieval · ingestion · evaluation | [Retrieval service](https://github.com/JSR2406/is-sarthi/tree/main/api/services) · [evaluation](https://github.com/JSR2406/is-sarthi/blob/main/docs/EVALUATION.md) · [data sources](https://github.com/JSR2406/is-sarthi/blob/main/docs/DATA_SOURCES.md) |
+| [SkillBridge](https://github.com/JSR2406/Skills-Bridge-) | Next.js · Firebase · AI learning workflows | [Architecture](https://github.com/JSR2406/Skills-Bridge-/blob/main/docs/ARCHITECTURE.md) · [frontend](https://github.com/JSR2406/Skills-Bridge-/tree/main/frontend) · [demo](https://skillsbridge-jet.vercel.app) |
+| [StudyDistill](https://github.com/JSR2406/StudyDistill-) | Document-grounded research · Next.js · Python | [Research pipeline](https://github.com/JSR2406/StudyDistill-/tree/main/omni-research) · [demo inputs](https://github.com/JSR2406/StudyDistill-/tree/main/demo) |
+| [ORCA Analytics](https://github.com/JSR2406/ORCA-) | Geospatial APIs · FastAPI · PostGIS | [Architecture](https://github.com/JSR2406/ORCA-/blob/main/docs/architecture.md) · [evaluation](https://github.com/JSR2406/ORCA-/tree/main/evaluation) · [SeaSafety prototype](https://github.com/JSR2406/ORCA-SeaSafety-SIh2026) |
+| [RoadGuard](https://github.com/JSR2406/roadguard) | Geospatial workflows · Node.js · SQLite | [Server](https://github.com/JSR2406/roadguard/tree/main/server) · [synthetic simulator](https://github.com/JSR2406/roadguard/tree/main/sim) · [tests](https://github.com/JSR2406/roadguard/tree/main/tests) |
+| [MeetFlow](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform) | Meeting intelligence · Next.js · Supabase | [AI routes](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform/tree/main/app/api/ai) · [Vitest suite](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform/tree/main/tests) |
 
-A transaction-risk prototype with model training, a scoring API, a review dashboard, and local monitoring. The reproducible quick start uses synthetic data.
+> The projects include prototypes and experimental systems. Their linked documentation describes sample data, evaluation limits and deployment status; none of these should be read as unsupported production or model-accuracy claims.
 
-**Explore:** [Run the demo](https://github.com/JSR2406/Fraud-Detection-Dashboard-#2-quick-start--demo-mode-no-dataset-needed) · [Training code](https://github.com/JSR2406/Fraud-Detection-Dashboard-/blob/main/scripts/train.py) · [Tests](https://github.com/JSR2406/Fraud-Detection-Dashboard-/tree/main/tests)
+## Technical skill map
 
-### [IS Sarthi ↗](https://github.com/JSR2406/is-sarthi)
+| Engineering area | Technologies & practices | Repository evidence |
+| --- | --- | --- |
+| **AI & LLM engineering** | LangGraph, LangChain, LLM orchestration, provider routing, deterministic fallback, tool integration, source grounding | [Business Saathi](https://github.com/JSR2406/Market-Research-Agent-) · [StudyDistill](https://github.com/JSR2406/StudyDistill-) |
+| **ML & data science** | Python, pandas, NumPy, scikit-learn, CatBoost, LightGBM, XGBoost; reproducible evaluation | [Traffic Demand](https://github.com/JSR2406/TRAFFIC-DEMAND-PREDICTION) · [BharatAQI-X](https://github.com/JSR2406/BharatAQI-X-) |
+| **Retrieval & data pipelines** | Semantic search, reranking, embeddings, provenance, Celery workers, PostgreSQL / PostGIS | [IS Sarthi](https://github.com/JSR2406/is-sarthi) · [ORCA](https://github.com/JSR2406/ORCA-) |
+| **Speech & multilingual interfaces** | Speech-to-text, text-to-speech, Sarvam AI, session memory, localization | [Business Saathi voice PR](https://github.com/JSR2406/Market-Research-Agent-/pull/5) · [SkillBridge](https://github.com/JSR2406/Skills-Bridge-) |
+| **Backend & APIs** | FastAPI, Python, REST, WebSockets, Node.js, Express, SQL, SQLite | [Business Saathi](https://github.com/JSR2406/Market-Research-Agent-) · [RoadGuard](https://github.com/JSR2406/roadguard) |
+| **Frontend & full stack** | TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Firebase, Supabase | [SkillBridge](https://github.com/JSR2406/Skills-Bridge-) · [MeetFlow](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform) |
+| **Engineering workflow** | Git/GitHub, Docker, pytest, Vitest, CI, environment configuration, regression checks | [ORCA tests](https://github.com/JSR2406/ORCA-/tree/main/tests) · [RoadGuard tests](https://github.com/JSR2406/roadguard/tree/main/tests) |
 
-`Information retrieval` · `Python` · `FastAPI`
+## Contributions & engineering work
 
-A procurement research prototype that retrieves and ranks candidate Indian Standards for a product specification. The repository documents the evaluation approach and the limitations of the source corpus.
+Selected, traceable pull requests from my GitHub account. Open proposals are distinguished from merged work.
 
-**Explore:** [Evaluation protocol](https://github.com/JSR2406/is-sarthi/blob/main/docs/EVALUATION.md) · [Data sources](https://github.com/JSR2406/is-sarthi/blob/main/docs/DATA_SOURCES.md)
+| Change | Evidence | Status |
+| --- | --- | --- |
+| Replaced the advisor voice flow with Sarvam speech and shared chat memory | [Business Saathi #5](https://github.com/JSR2406/Market-Research-Agent-/pull/5) | Merged |
+| Improved regional-language advisor fallback | [Business Saathi #6](https://github.com/JSR2406/Market-Research-Agent-/pull/6) | Merged |
+| Corrected financing-intent parsing and eligibility validation; added regression coverage | [Business Saathi #4](https://github.com/JSR2406/Market-Research-Agent-/pull/4) | Merged |
+| Improved practice-test generation and voice-call integration | [SkillBridge #2](https://github.com/JSR2406/Skills-Bridge-/pull/2) | Merged |
+| Proposed reproducible builds and bounded practice-test requests | [SkillBridge #3](https://github.com/JSR2406/Skills-Bridge-/pull/3) | Open |
+| Documented reproducible ocean-data architecture and setup | [ORCA Analytics #1](https://github.com/JSR2406/ORCA-/pull/1) | Merged |
+| Proposed geospatial alert regression coverage | [RoadGuard #2](https://github.com/JSR2406/roadguard/pull/2) | Open |
+| Proposed voice demo, scheduling and optional AI improvements to an upstream MCP project | [checkin-relay #1](https://github.com/tashawink1757-dot/checkin-relay/pull/1) | Open upstream PR |
 
-### [GCC WealthTech ↗](https://github.com/JSR2406/GCC-WEALTH-INVESTMENT-PLATFORM-)
+[All authored pull requests](https://github.com/pulls?q=is%3Apr+author%3AJSR2406) · [GitHub contribution activity](https://github.com/JSR2406#js-contribution-activity) · [Repositories](https://github.com/JSR2406?tab=repositories)
 
-`FinTech` · `Next.js` · `FastAPI`
+### Open-source learning
 
-A GCC-focused wealth management prototype with bank-branded views, a portfolio dashboard, investing goals, and KYC and tax-reporting demo flows. The project includes sample data and mock integrations.
-
-**Explore:** [Repository layout](https://github.com/JSR2406/GCC-WEALTH-INVESTMENT-PLATFORM-#repository-layout) · [User app](https://github.com/JSR2406/GCC-WEALTH-INVESTMENT-PLATFORM-/tree/main/wealth-platform-user-app) · [API](https://github.com/JSR2406/GCC-WEALTH-INVESTMENT-PLATFORM-/tree/main/wealth-platform-backend)
-
-### ORCA marine intelligence
-
-`Geospatial data` · `Next.js` · `FastAPI`
-
-[**ORCA SeaSafety**](https://github.com/JSR2406/ORCA-SeaSafety-SIh2026) is a hackathon prototype for exploring marine conditions, potential fishing zones, and risk workflows. [**ORCA Analytics**](https://github.com/JSR2406/ORCA-) documents a separate implementation with ARGO ingestion, structured queries, and evidence provenance.
-
-**Explore:** [SeaSafety project guide](https://github.com/JSR2406/ORCA-SeaSafety-SIh2026/blob/main/docs/ORCA_FEATURES_GUIDE.md) · [Analytics architecture](https://github.com/JSR2406/ORCA-/blob/main/docs/architecture.md)
+Reference forks are kept for learning and collaboration, not presented as original implementations: [MCP Servers](https://github.com/modelcontextprotocol/servers), [LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch), [Graphify](https://github.com/Graphify-Labs/graphify), [MLOps course](https://github.com/entbappy/Ultimate-MLOps-Full-Course), and [The Algorithms C++](https://github.com/TheAlgorithms/C-Plus-Plus).
 
 ## Project catalog
 
-### FinTech and wealth management
+Browse by engineering domain. Expand the categories below for the wider portfolio.
+
+<details>
+<summary><strong>FinTech and wealth management</strong></summary>
 
 | Project | What you can explore |
 | --- | --- |
@@ -62,7 +82,10 @@ A GCC-focused wealth management prototype with bank-branded views, a portfolio d
 | [AI Receipt Assistant](https://github.com/JSR2406/AI-Receipt-Assistant-) | Image-to-structured-data extraction for receipts and invoices in a Next.js app. |
 | [Stock Prediction Dashboard](https://github.com/JSR2406/stock-prediction-dashboard) | Market time-series charts and experimental forecasting models. |
 
-### Applied AI and automation
+</details>
+
+<details>
+<summary><strong>Applied AI and automation</strong></summary>
 
 | Project | What you can explore |
 | --- | --- |
@@ -76,7 +99,10 @@ A GCC-focused wealth management prototype with bank-branded views, a portfolio d
 | [Sales Generation AI Agent](https://github.com/JSR2406/SALES-GENERATION-AI-AGENT-) | B2B sales workflow prototype with separate web and API services. |
 | [Fake News Detector](https://github.com/JSR2406/MINI-PROJECT-FAKE-NEWS-DETECTOR-) | Browser prototype that presents example results and simulated news-credibility scores. |
 
-### Geospatial and public-interest systems
+</details>
+
+<details>
+<summary><strong>Geospatial and public-interest systems</strong></summary>
 
 | Project | What you can explore |
 | --- | --- |
@@ -90,7 +116,10 @@ A GCC-focused wealth management prototype with bank-branded views, a portfolio d
 | [Campus Cleanliness System](https://github.com/JSR2406/campus-cleanliness-system) | Report and assign campus maintenance issues, then follow them through resolution. |
 | [Eco-Sync](https://github.com/JSR2406/GDG-Hackathon-) | Campus-sustainability hackathon prototype for image-based item listing, barter matching, and eco-credits. |
 
-### Full-stack products and web experiences
+</details>
+
+<details>
+<summary><strong>Full-stack products and web experiences</strong></summary>
 
 | Project | What you can explore |
 | --- | --- |
@@ -112,7 +141,10 @@ A GCC-focused wealth management prototype with bank-branded views, a portfolio d
 | [Project and Certification Gallery](https://github.com/JSR2406/Project-Gallery-Janmejay-Singh-) | React and Vite site showcasing projects and certifications. |
 | [Personal Portfolio Website](https://github.com/JSR2406/PERSONAL-PORTFOLIO-WEBSITE-) | Personal portfolio frontend built with React and Vite. |
 
-### Developer tools and experiments
+</details>
+
+<details>
+<summary><strong>Developer tools and experiments</strong></summary>
 
 | Project | What you can explore |
 | --- | --- |
@@ -122,12 +154,20 @@ A GCC-focused wealth management prototype with bank-branded views, a portfolio d
 | [Voice Automation](https://github.com/JSR2406/Voice-based-personal-assistant) | Windows Python prototype that maps spoken commands to desktop actions. |
 | [EpiSpy Functional Models](https://github.com/JSR2406/EPISPY-FUNCTIONAL-MODELS) | Companion repository with model artifacts and a synthetic-data application experiment. |
 
-## Technical toolkit
+</details>
 
-| Area | Tools |
+<details>
+<summary><strong>Additional projects and implementation experiments</strong></summary>
+
+| Project | Engineering focus |
 | --- | --- |
-| Machine learning & data | Python · pandas · NumPy · scikit-learn |
-| APIs & web | FastAPI · TypeScript · Node.js · React · Next.js |
-| Data & development | SQL · SQLite · Firebase · Git · Docker |
+| [Agentic AI experiments](https://github.com/JSR2406/AGENTIC-AI-) | Python API, agent modules, dashboards and ML utilities. |
+| [Exam Seating / Chatbot repository](https://github.com/JSR2406/EXAM-SEATING-ARRANGEMENT-CHATBOT) | React and FastAPI conversational AI codebase; exam-specific workflow is not established by the current files. |
+| [Flask To-Do](https://github.com/JSR2406/To-do-list-application-) | Task management, server-rendered screens and Python service routes. |
+| [Smart Campus Cleanliness](https://github.com/JSR2406/Smart-Campus-Cleanliness-Reporting-and-Monitoring-System-) | Role-based reporting and issue lifecycle prototype. |
 
-[Connect on LinkedIn ↗](https://linkedin.com/in/janmejay-singh-rathore) · [Browse all repositories ↗](https://github.com/JSR2406?tab=repositories)
+</details>
+
+---
+
+<p align="center"><a href="https://linkedin.com/in/janmejay-singh-rathore"><strong>Connect on LinkedIn</strong></a> · <a href="https://github.com/JSR2406?tab=repositories"><strong>Explore my repositories</strong></a></p>
