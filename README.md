@@ -5,7 +5,7 @@
 <h1 align="center">Janmejay Singh Rathore</h1>
 <p align="center"><strong>Applied AI · Agentic Systems · Product Engineering</strong></p>
 <p align="center">
-  <a href="https://jsr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/INTERACTIVE_PORTFOLIO-0d2826?style=for-the-badge&logo=vercel&logoColor=7af7d7" alt="Interactive portfolio"></a>
+  <a href="https://jsr-s-achievement-gallery.vercel.app/"><img src="https://img.shields.io/badge/INTERACTIVE_PORTFOLIO-0d2826?style=for-the-badge&logo=vercel&logoColor=7af7d7" alt="Interactive portfolio"></a>
   <a href="https://linkedin.com/in/janmejay-singh-rathore"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"></a>
   <a href="https://github.com/JSR2406?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_CODE-151b23?style=for-the-badge&logo=github&logoColor=ffffff" alt="Repositories"></a>
 </p>
@@ -61,7 +61,7 @@ I build AI systems that turn unstructured information and complex business workf
 </tr>
 </table>
 
-**More engineering work:** [RoadGuard](https://github.com/JSR2406/roadguard) · [EpiSpy](https://github.com/JSR2406/EPISPY-DEMO-) · [MCP server](https://github.com/JSR2406/MCP-server-) · [Traffic demand ML](https://github.com/JSR2406/TRAFFIC-DEMAND-PREDICTION) · [All projects and demos](https://jsr-portfolio.vercel.app/#projects)
+**More engineering work:** [RoadGuard](https://github.com/JSR2406/roadguard) · [EpiSpy](https://github.com/JSR2406/EPISPY-DEMO-) · [MCP server](https://github.com/JSR2406/MCP-server-) · [Traffic demand ML](https://github.com/JSR2406/TRAFFIC-DEMAND-PREDICTION) · [All projects and demos](https://jsr-s-achievement-gallery.vercel.app/#projects)
 
 > These are prototypes and experiments unless explicitly documented otherwise. Source links, evaluation results and limitations are provided so reviewers can distinguish implementation from deployment claims.
 
@@ -228,4 +228,4 @@ Browse by engineering domain. Expand the categories below for the wider portfoli
 ---
 
 <p align="center"><strong>Have a challenging AI or product problem?</strong><br/>
-<a href="https://jsr-portfolio.vercel.app/">Explore the portfolio</a> · <a href="https://linkedin.com/in/janmejay-singh-rathore">Connect on LinkedIn</a></p>
+<a href="https://jsr-s-achievement-gallery.vercel.app/">Explore the portfolio</a> · <a href="https://linkedin.com/in/janmejay-singh-rathore">Connect on LinkedIn</a></p>
