@@ -2,51 +2,101 @@
   <img width="100%" src="./profile-banner.png" alt="Janmejay Singh Rathore — Applied AI, machine learning and backend engineering">
 </p>
 
-<h2 align="center">Applied AI · Agentic Systems · ML Engineering · Full-Stack Development</h2>
-
+<h1 align="center">Janmejay Singh Rathore</h1>
+<p align="center"><strong>Applied AI · Agentic Systems · Product Engineering</strong></p>
 <p align="center">
-  <a href="https://linkedin.com/in/janmejay-singh-rathore"><strong>LinkedIn</strong></a> ·
-  <a href="#featured-engineering"><strong>Projects</strong></a> ·
-  <a href="#technical-skill-map"><strong>Skills</strong></a> ·
-  <a href="#contributions--engineering-work"><strong>Contributions</strong></a> ·
-  <a href="#project-catalog"><strong>Repository catalog</strong></a>
+  <a href="https://jsr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/INTERACTIVE_PORTFOLIO-0d2826?style=for-the-badge&logo=vercel&logoColor=7af7d7" alt="Interactive portfolio"></a>
+  <a href="https://linkedin.com/in/janmejay-singh-rathore"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"></a>
+  <a href="https://github.com/JSR2406?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_CODE-151b23?style=for-the-badge&logo=github&logoColor=ffffff" alt="Repositories"></a>
 </p>
 
-<p align="center"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" /> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1F2937?style=for-the-badge&logo=langgraph&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></p>
+I build AI systems that turn unstructured information and complex business workflows into **usable, testable products**. My focus is tool-using agents, retrieval, model evaluation, reliable APIs and product development.
 
-I'm an **Artificial Intelligence & Data Science student at DY Patil College of Engineering, Akurdi, Pune** building applied AI products across retrieval, agent orchestration, ML experimentation, backend APIs and end-to-end web systems. I enjoy translating research and product requirements into code that is inspectable, testable and usable.
+**B.Tech · Artificial Intelligence & Data Science** at D.Y. Patil College of Engineering, Pune (2024–2028). Open to AI/ML engineering internships, research collaborations and product engineering opportunities.
 
-- **Engineering interests:** evidence-grounded LLM systems, tool-using agents, multilingual interfaces, ML evaluation and reliable backend workflows.
-- **Technical leadership:** led the technical team for [Sambhav 3.0](https://github.com/JSR2406/SAMBHAV3.0), our college techfest.
-- **Open to:** AI/ML engineering, software engineering internships and research collaborations.
+## Featured systems
 
-## Featured engineering
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>AI Business Saathi</h3>
+<p><strong>Agentic AI · Research orchestration</strong></p>
+<p>Business brief → multi-agent research → source-grounded advisory → review loop. FastAPI streams workflow progress while LangGraph coordinates revision.</p>
+<p><a href="https://github.com/JSR2406/Market-Research-Agent-">Repository</a> · <a href="https://github.com/JSR2406/Market-Research-Agent-/tree/main/backend/agentic">Agent graph</a> · <a href="https://market-research-agent-neon.vercel.app">Demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>IS Sarthi</h3>
+<p><strong>Semantic retrieval · Evidence-grounded discovery</strong></p>
+<p>Ranks candidate Indian Standards for procurement specifications using semantic retrieval and citation expansion. Corpus and evaluation limits are documented.</p>
+<p><a href="https://github.com/JSR2406/is-sarthi">Repository</a> · <a href="https://github.com/JSR2406/is-sarthi/blob/main/docs/EVALUATION.md">Evaluation</a> · <a href="https://github.com/JSR2406/is-sarthi/blob/main/docs/DATA_SOURCES.md">Data sources</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>StudyDistill</h3>
+<p><strong>Document intelligence · RAG workflows</strong></p>
+<p>Research workspace with document ingestion, chunking and source-aware Q&A. Local PDF workflow checked; hosted AI output requires provider configuration.</p>
+<p><a href="https://github.com/JSR2406/StudyDistill-">Repository</a> · <a href="https://github.com/JSR2406/StudyDistill-/tree/main/omni-research">Research pipeline</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>ORCA Analytics</h3>
+<p><strong>Geospatial data · FastAPI · PostGIS</strong></p>
+<p>Marine analytics prototype with mapped observations, documented data provenance and an evaluation suite.</p>
+<p><a href="https://github.com/JSR2406/ORCA-">Repository</a> · <a href="https://github.com/JSR2406/ORCA-/blob/main/docs/architecture.md">Architecture</a> · <a href="https://github.com/JSR2406/ORCA-/tree/main/evaluation">Evaluation</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>MeetFlow</h3>
+<p><strong>Full-stack AI product · Next.js · Supabase</strong></p>
+<p>Meeting workspace with structured notes, task planning, and AI-assisted summary and action-item extraction.</p>
+<p><a href="https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform">Repository</a> · <a href="https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform/tree/main/tests">Tests</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>SkillsBridge</h3>
+<p><strong>Learning platform · Next.js · Firebase</strong></p>
+<p>Mentor discovery, scheduling and peer learning; top 10 finalist at DevFusion.</p>
+<p><a href="https://github.com/JSR2406/Skills-Bridge-">Repository</a> · <a href="https://github.com/JSR2406/Skills-Bridge-/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
+</td>
+</tr>
+</table>
 
-| Project | Technical focus | Explore the implementation |
-| --- | --- | --- |
-| [AI Business Saathi](https://github.com/JSR2406/Market-Research-Agent-) | Agentic AI · LangGraph · FastAPI · Next.js | [Agent workflows](https://github.com/JSR2406/Market-Research-Agent-/tree/main/backend/agentic) · [tests](https://github.com/JSR2406/Market-Research-Agent-/tree/main/tests) · [demo](https://market-research-agent-neon.vercel.app) |
-| [IS Sarthi](https://github.com/JSR2406/is-sarthi) | Semantic retrieval · ingestion · evaluation | [Retrieval service](https://github.com/JSR2406/is-sarthi/tree/main/api/services) · [evaluation](https://github.com/JSR2406/is-sarthi/blob/main/docs/EVALUATION.md) · [data sources](https://github.com/JSR2406/is-sarthi/blob/main/docs/DATA_SOURCES.md) |
-| [SkillBridge](https://github.com/JSR2406/Skills-Bridge-) | Next.js · Firebase · AI learning workflows | [Architecture](https://github.com/JSR2406/Skills-Bridge-/blob/main/docs/ARCHITECTURE.md) · [frontend](https://github.com/JSR2406/Skills-Bridge-/tree/main/frontend) · [demo](https://skillsbridge-jet.vercel.app) |
-| [StudyDistill](https://github.com/JSR2406/StudyDistill-) | Document-grounded research · Next.js · Python | [Research pipeline](https://github.com/JSR2406/StudyDistill-/tree/main/omni-research) · [demo inputs](https://github.com/JSR2406/StudyDistill-/tree/main/demo) |
-| [ORCA Analytics](https://github.com/JSR2406/ORCA-) | Geospatial APIs · FastAPI · PostGIS | [Architecture](https://github.com/JSR2406/ORCA-/blob/main/docs/architecture.md) · [evaluation](https://github.com/JSR2406/ORCA-/tree/main/evaluation) · [SeaSafety prototype](https://github.com/JSR2406/ORCA-SeaSafety-SIh2026) |
-| [RoadGuard](https://github.com/JSR2406/roadguard) | Geospatial workflows · Node.js · SQLite | [Server](https://github.com/JSR2406/roadguard/tree/main/server) · [synthetic simulator](https://github.com/JSR2406/roadguard/tree/main/sim) · [tests](https://github.com/JSR2406/roadguard/tree/main/tests) |
-| [MeetFlow](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform) | Meeting intelligence · Next.js · Supabase | [AI routes](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform/tree/main/app/api/ai) · [Vitest suite](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform/tree/main/tests) |
+**More engineering work:** [RoadGuard](https://github.com/JSR2406/roadguard) · [EpiSpy](https://github.com/JSR2406/EPISPY-DEMO-) · [MCP server](https://github.com/JSR2406/MCP-server-) · [Traffic demand ML](https://github.com/JSR2406/TRAFFIC-DEMAND-PREDICTION) · [All projects and demos](https://jsr-portfolio.vercel.app/#projects)
 
-> The projects include prototypes and experimental systems. Their linked documentation describes sample data, evaluation limits and deployment status; none of these should be read as unsupported production or model-accuracy claims.
+> These are prototypes and experiments unless explicitly documented otherwise. Source links, evaluation results and limitations are provided so reviewers can distinguish implementation from deployment claims.
 
-## Technical skill map
+## Engineering beyond the prototypes
 
-| Engineering area | Technologies & practices | Repository evidence |
-| --- | --- | --- |
-| **AI & LLM engineering** | LangGraph, LangChain, LLM orchestration, provider routing, deterministic fallback, tool integration, source grounding | [Business Saathi](https://github.com/JSR2406/Market-Research-Agent-) · [StudyDistill](https://github.com/JSR2406/StudyDistill-) |
-| **ML & data science** | Python, pandas, NumPy, scikit-learn, CatBoost, LightGBM, XGBoost; reproducible evaluation | [Traffic Demand](https://github.com/JSR2406/TRAFFIC-DEMAND-PREDICTION) · [BharatAQI-X](https://github.com/JSR2406/BharatAQI-X-) |
-| **Retrieval & data pipelines** | Semantic search, reranking, embeddings, provenance, Celery workers, PostgreSQL / PostGIS | [IS Sarthi](https://github.com/JSR2406/is-sarthi) · [ORCA](https://github.com/JSR2406/ORCA-) |
-| **Speech & multilingual interfaces** | Speech-to-text, text-to-speech, Sarvam AI, session memory, localization | [Business Saathi voice PR](https://github.com/JSR2406/Market-Research-Agent-/pull/5) · [SkillBridge](https://github.com/JSR2406/Skills-Bridge-) |
-| **Backend & APIs** | FastAPI, Python, REST, WebSockets, Node.js, Express, SQL, SQLite | [Business Saathi](https://github.com/JSR2406/Market-Research-Agent-) · [RoadGuard](https://github.com/JSR2406/roadguard) |
-| **Frontend & full stack** | TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Firebase, Supabase | [SkillBridge](https://github.com/JSR2406/Skills-Bridge-) · [MeetFlow](https://github.com/JSR2406/MeetFlow-AI-Powered-Interactive-Meeting-Intelligence-Platform) |
-| **Engineering workflow** | Git/GitHub, Docker, pytest, Vitest, CI, environment configuration, regression checks | [ORCA tests](https://github.com/JSR2406/ORCA-/tree/main/tests) · [RoadGuard tests](https://github.com/JSR2406/roadguard/tree/main/tests) |
+- **SpidoAI — Founder's Office, EV Intelligence:** turn customer signals and competitive research into product and go-to-market briefs.
+- **Sambhav 3.0 — Technical Lead:** coordinated a 10-member technical team developing the college techfest website. [Code](https://github.com/JSR2406/SAMBHAV3.0)
+- **Xylofy AI — AI & Analytics Internship:** SQL and Power BI dashboards, data cleaning and sentiment-analysis preparation.
+- **Creator Scout & Enginow:** founder's office research and full-stack development experience.
 
-## Contributions & engineering work
+## Stack & engineering practice
+
+| Domain | Tools and methods |
+| --- | --- |
+| **Agentic AI & retrieval** | LangGraph · LangChain · RAG · tool calling · embeddings · source grounding |
+| **ML engineering** | Python · PyTorch · Transformers · scikit-learn · pandas · NumPy · LightGBM · XGBoost |
+| **Full stack & backend** | TypeScript · React · Next.js · FastAPI · REST · WebSockets · SQL |
+| **Data & operations** | PostgreSQL · SQLite · Supabase · Firebase · Power BI · n8n |
+| **Reliability & delivery** | Docker · GitHub Actions · pytest · Vitest · source-aware evaluation |
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-17252e?style=for-the-badge&logo=python&logoColor=73c4fe">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-17252e?style=for-the-badge&logo=typescript&logoColor=73c4fe">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-17252e?style=for-the-badge&logo=fastapi&logoColor=7af7d7">
+  <img alt="React" src="https://img.shields.io/badge/React-17252e?style=for-the-badge&logo=react&logoColor=73c4fe">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-17252e?style=for-the-badge&logo=docker&logoColor=73c4fe">
+</p>
+
+## Contribution activity
+
+[**Open my GitHub contribution calendar**](https://github.com/JSR2406#js-contribution-activity) · [Authored pull requests](https://github.com/pulls?q=is%3Apr+author%3AJSR2406)
+
+GitHub contribution visibility follows my profile privacy settings.
+
+### Selected engineering changes
 
 Selected, traceable pull requests from my GitHub account. Open proposals are distinguished from merged work.
 
@@ -62,6 +112,11 @@ Selected, traceable pull requests from my GitHub account. Open proposals are dis
 | Proposed voice demo, scheduling and optional AI improvements to an upstream MCP project | [checkin-relay #1](https://github.com/tashawink1757-dot/checkin-relay/pull/1) | Open upstream PR |
 
 [All authored pull requests](https://github.com/pulls?q=is%3Apr+author%3AJSR2406) · [GitHub contribution activity](https://github.com/JSR2406#js-contribution-activity) · [Repositories](https://github.com/JSR2406?tab=repositories)
+
+
+
+<details>
+<summary><strong>Explore the complete repository catalog and learning references</strong></summary>
 
 ### Open-source learning
 
@@ -168,6 +223,9 @@ Browse by engineering domain. Expand the categories below for the wider portfoli
 
 </details>
 
+</details>
+
 ---
 
-<p align="center"><a href="https://linkedin.com/in/janmejay-singh-rathore"><strong>Connect on LinkedIn</strong></a> · <a href="https://github.com/JSR2406?tab=repositories"><strong>Explore my repositories</strong></a></p>
+<p align="center"><strong>Have a challenging AI or product problem?</strong><br/>
+<a href="https://jsr-portfolio.vercel.app/">Explore the portfolio</a> · <a href="https://linkedin.com/in/janmejay-singh-rathore">Connect on LinkedIn</a></p>
