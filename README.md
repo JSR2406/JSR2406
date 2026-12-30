@@ -14,6 +14,12 @@ I build AI systems that turn unstructured information and complex business workf
 
 **B.Tech · Artificial Intelligence & Data Science** at D.Y. Patil College of Engineering, Pune (2024–2028). Open to AI/ML engineering internships, research collaborations and product engineering opportunities.
 
+## GitHub contribution map
+
+[<img src="./contribution-calendar.svg" width="100%" alt="Public GitHub contribution heatmap captured 30 December 2026: 818 contributions in the last year."/>](https://github.com/JSR2406#js-contribution-activity)
+
+[**View the live GitHub contribution calendar →**](https://github.com/JSR2406#js-contribution-activity) · Public activity only; the illustration above is a dated snapshot.
+
 ## Featured systems
 
 <table>
@@ -94,7 +100,7 @@ I build AI systems that turn unstructured information and complex business workf
 
 [**Open my GitHub contribution calendar**](https://github.com/JSR2406#js-contribution-activity) · [Authored pull requests](https://github.com/pulls?q=is%3Apr+author%3AJSR2406)
 
-GitHub contribution visibility follows my profile privacy settings.
+Only public contributions are visible. Private repository contribution counts remain hidden.
 
 ### Selected engineering changes
 
