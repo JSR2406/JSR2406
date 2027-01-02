@@ -61,11 +61,13 @@ I build AI systems that turn unstructured information and complex business workf
 <td width="50%" valign="top">
 <h3>SkillsBridge</h3>
 <p><strong>Learning platform · Next.js · Firebase</strong></p>
-<p>Mentor discovery, scheduling and peer learning; top 10 finalist at DevFusion.</p>
+<p>Mentor discovery, scheduling and peer learning; SkillsBridge secured 2nd position at DevFusion, IIT Bombay.</p>
 <p><a href="https://github.com/JSR2406/Skills-Bridge-">Repository</a> · <a href="https://github.com/JSR2406/Skills-Bridge-/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
 </td>
 </tr>
 </table>
+
+**VentureOS:** private-source founder intelligence prototype. Source-linked search over 50 programme records, eligibility and uncertainty checks, account-scoped tracking, and a time-limited FastAPI/PostgreSQL reviewer deployment verified 2 January 2027. Current calls are not confirmed; no automatic applications.
 
 **More engineering work:** [RoadGuard](https://github.com/JSR2406/roadguard) · [EpiSpy](https://github.com/JSR2406/EPISPY-DEMO-) · [MCP server](https://github.com/JSR2406/MCP-server-) · [Traffic demand ML](https://github.com/JSR2406/TRAFFIC-DEMAND-PREDICTION) · [All projects and demos](https://jsr-s-achievement-gallery.vercel.app/#projects)
 
